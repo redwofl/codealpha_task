@@ -1,0 +1,15 @@
+## Network Sniffer (Python + Tkinter)
+
+### Features
+- Live packet sniffing (requires Npcap on Windows)
+- Offline PCAP analysis (no drivers required)
+- GUI-based packet inspection
+- Protocol statistics
+- Website detection
+
+### Note
+Due to Windows security restrictions, live packet capture requires Npcap.
+Offline PCAP analysis works on any system without additional drivers.
+
+### Usage
+python gui_sniffer.py
