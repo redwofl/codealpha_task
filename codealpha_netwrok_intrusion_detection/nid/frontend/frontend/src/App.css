@@ -1,0 +1,180 @@
+/* ---------- GLOBAL ---------- */
+body {
+  background: radial-gradient(circle at top, #020617, #000);
+  color: #e5e7eb;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  margin: 0;
+}
+
+/* ---------- LAYOUT ---------- */
+.container {
+  width: 95%;
+  margin: auto;
+  padding-bottom: 40px;
+}
+
+/* ---------- HEADER ---------- */
+h1 {
+  text-align: center;
+  color: #22d3ee;
+  margin: 25px 0;
+  letter-spacing: 1px;
+  text-shadow: 0 0 15px rgba(34, 211, 238, 0.4);
+}
+
+/* ---------- BUTTONS ---------- */
+.buttons {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.buttons button {
+  margin: 8px;
+  padding: 12px 24px;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Enabled buttons */
+.buttons button:not(:disabled) {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  box-shadow: 0 0 15px rgba(14, 165, 233, 0.4);
+}
+
+.buttons button:not(:disabled):hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 0 25px rgba(14, 165, 233, 0.8);
+}
+
+/* Disabled buttons */
+.buttons button:disabled {
+  background: #475569;
+  cursor: not-allowed;
+  opacity: 0.6;
+  box-shadow: none;
+}
+
+/* ---------- IDS STATUS TEXT ---------- */
+.status-text {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+.status-on {
+  color: #22c55e;
+  text-shadow: 0 0 10px rgba(34, 197, 94, 0.6);
+}
+
+.status-off {
+  color: #ef4444;
+  text-shadow: 0 0 10px rgba(239, 68, 68, 0.6);
+}
+
+/* ---------- STATS CARDS ---------- */
+.stats {
+  display: flex;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.card {
+  background: linear-gradient(180deg, #020617, #020617);
+  padding: 20px;
+  border: 1px solid #22d3ee;
+  border-radius: 14px;
+  text-align: center;
+  flex: 1;
+  font-size: 17px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(34, 211, 238, 0.2);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 30px rgba(34, 211, 238, 0.6);
+}
+
+/* Glow for total attacks */
+.glow {
+  box-shadow: 0 0 25px rgba(34, 211, 238, 0.7);
+}
+
+/* ---------- ALERT CARDS ---------- */
+.alerts {
+  margin-top: 20px;
+}
+
+.alert-card {
+  background: #020617;
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.7);
+}
+
+.alert-card b {
+  color: #38bdf8;
+}
+
+.alert-card span {
+  margin-left: 10px;
+  font-weight: bold;
+}
+
+/* Severity glow */
+.alert-card[style*="ef4444"] {
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.6);
+}
+
+.alert-card[style*="facc15"] {
+  box-shadow: 0 0 15px rgba(250, 204, 21, 0.6);
+}
+
+.alert-card[style*="22c55e"] {
+  box-shadow: 0 0 15px rgba(34, 197, 94, 0.6);
+}
+
+/* ---------- BLOCK IP ---------- */
+.block {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+input {
+  padding: 10px 14px;
+  background: #000;
+  border: 1px solid #22d3ee;
+  color: #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus {
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.7);
+}
+
+/* ---------- GRAPH TITLE ---------- */
+h2 {
+  margin-top: 35px;
+  color: #67e8f9;
+  text-align: center;
+}
+
+/* ---------- SCROLLBAR ---------- */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #22d3ee;
+  border-radius: 10px;
+}
